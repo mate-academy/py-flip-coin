@@ -22,6 +22,7 @@ def draw_gaussian_distribution_graph(distribution: dict) -> None:
         list(distribution.values()),
         color="blue",
     )
+
     plt.title("Gaussian distribution")
     plt.xlabel("Heads count")
     plt.ylabel("Drop percentage %")
@@ -29,4 +30,5 @@ def draw_gaussian_distribution_graph(distribution: dict) -> None:
     plt.ylim(0, 100)
     plt.xticks(range(11))
     plt.yticks(range(0, 101, 10))
+
     plt.show()
