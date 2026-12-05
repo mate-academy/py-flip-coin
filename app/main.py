@@ -21,5 +21,5 @@ x_y_dict = flip_coin()
 x_points = np.array([x for x in x_y_dict])
 y_points = np.array([y for x, y in x_y_dict.items()])
 
-plt.plot(x_points, y_points, 'o')
+plt.plot(x_points, y_points, "o")
 plt.show()
