@@ -20,10 +20,10 @@ def flip_coin() -> dict:
 def draw_gaussian_distribution_graph() -> None:
     distribution = flip_coin()
 
-    x = list(distribution.keys())
-    y = list(distribution.values())
+    number_of_heads = list(distribution.keys())
+    percentages = list(distribution.values())
 
-    plt.plot(x, y, marker="o")
+    plt.plot(number_of_heads, percentages, marker="o")
     plt.title("Gaussian Distribution")
     plt.xlabel("Number of Heads")
     plt.ylabel("Percentage")
