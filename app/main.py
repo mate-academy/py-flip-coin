@@ -1,7 +1,7 @@
 import random
 
 
-def flip_coin(times: int) -> dict:
+def flip_coin(times: int = 10000) -> dict:
     counts = {heads: 0 for heads in range(11)}
     for _ in range(times):
         heads = sum(
