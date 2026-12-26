@@ -1,1 +1,5 @@
-# write your code here
+import random
+
+
+def flip_coin() -> str:
+    return random.choice(["Heads", "Tails"])
